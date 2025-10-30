@@ -1,6 +1,4 @@
-# Breach Bot Starter Code
-
-This is the Starter Code for Breach Bot!
+This is the Breach Bot project, I created it during the Girls Who Code 2025 Summer Pathways Program. Through interacting with the chatbot, you can learn about the 2017 WannaCry ransomware breach and it's specific impact on the National Health Service (NHS). Originally created on Replit in Python. Breachbot is the second of five Python Cybersecurity projects from Pathways. This project took me a few days because I wanted to research the breach more, (And I went down a rabbithole of documentaries and articles). I found that this topic was deeply interesting to me, which is why this is my favortite project from those that I've created for Pathways. It's definitely a field I would like to explore more. During the process of creating BreachBot, I learned a lot about how to set up a chatbot and allow loops after certain answers are picked, but I also learned so much about the covered breach and how to add my own words, reflections and opinions to my project.
 
 ### Project Requirements
 - Your project should:
@@ -30,3 +28,5 @@ README.md file give you more documentation and information about a program. They
 
 ### ← main.py
 This is where you will write your main program.
+
+[![Athena Award Badge](https://img.shields.io/endpoint?url=https%3A%2F%2Faward.athena.hackclub.com%2Fapi%2Fbadge)](https://award.athena.hackclub.com?utm_source=readme)
